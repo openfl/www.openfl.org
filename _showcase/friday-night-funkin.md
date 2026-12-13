@@ -9,4 +9,6 @@ html5: https://ninja-muffin24.itch.io/funkin
 windows: https://ninja-muffin24.itch.io/funkin/purchase
 mac: https://ninja-muffin24.itch.io/funkin/purchase
 linux: https://ninja-muffin24.itch.io/funkin/purchase
+android: https://play.google.com/store/apps/details?id=me.funkin.fnf
+ios: https://apps.apple.com/us/app/friday-night-funkin-mobile/id6740428530
 ---
